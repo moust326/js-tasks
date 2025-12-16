@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // question 2
+        
+function Course(code, title, creditHours) {
+  this.code = code;
+  this.title = title;
+  this.creditHours = creditHours;
+}
+let courses = [];
+for (let i = 1; i <= 3; i++) {
+  let code = prompt("Enter Course Code for Course " + i + ":");
+  let title = prompt("Enter Course Title for Course " + i + ":");
+  let creditHours = Number(prompt("Enter Credit Hours for Course " + i + ":"));
+
+  let course = new Course(code, title, creditHours);
+  courses.push(course);
+}
+console.log("Course Information:");
+courses.forEach((course, index) => {
+  console.log("Course " + (index + 1) + ":");
+  console.log("Code: " + course.code);
+  console.log("Title: " + course.title);
+  console.log("Credit Hours: " + course.creditHours);
+  console.log("-----------------------");
+});
+
+
+    </script>
+</body>
+</html>
